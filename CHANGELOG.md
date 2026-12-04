@@ -1,3 +1,13 @@
+# [3.0.0](https://github.com/CoCreateJS/cursors/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([27f12fa](https://github.com/CoCreateJS/cursors/commit/27f12fae0bb59fd3fedf6371040bea031e5bfd78))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/cursors/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
