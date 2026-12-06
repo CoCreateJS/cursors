@@ -11,7 +11,8 @@
     "collaboration",
     "shared-editing",
     "html5-framework",
-    "javascript-framework"
+    "javascript-framework",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
