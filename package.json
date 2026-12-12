@@ -12,7 +12,16 @@
     "shared-editing",
     "html5-framework",
     "javascript-framework",
-    "cocreatejs"
+    "cocreatejs",
+    "collaborative-framework",
+    "collaborative-editing",
+    "realtime-collaboration",
+    "collaborative",
+    "multi-user",
+    "javascript",
+    "browser",
+    "composable",
+    "cursor-overlay"
   ],
   "publishConfig": {
     "access": "public"
