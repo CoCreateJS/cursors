@@ -50,10 +50,10 @@
     ".": "./src/index.js"
   },
   "dependencies": {
-    "@cocreate/utils": "^3.1.0"
+    "@cocreate/utils": "^3.1.1"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^3.0.1"
+    "@cocreate/webpack": "^3.0.2"
   },
   "allowScripts": {
     "@cocreate/utils@1.57.0": true,
