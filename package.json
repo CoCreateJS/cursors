@@ -29,7 +29,8 @@
   "scripts": {
     "start": "webpack --config webpack.config.js",
     "build": "webpack --mode=production --config webpack.config.js",
-    "dev": "webpack --config webpack.config.js --watch"
+    "dev": "webpack --config webpack.config.js --watch",
+    "test": "node --test test/*.test.cjs"
   },
   "repository": {
     "type": "git",
